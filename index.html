@@ -1,134 +1,268 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Welcome to the personal website of IC Terra.">
-  <title>IC Terra | Ingenieria Consultores</title>
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0b1120;
-      color: #f8fafc;
-      line-height: 1.7;
-    }
-
-    nav {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #263248;
-    }
-
-    nav a {
-      color: #cbd5e1;
-      text-decoration: none;
-      margin-left: 20px;
-    }
-
-    .hero {
-      min-height: 70vh;
-      padding: 100px 8%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .hero h1 {
-      font-size: clamp(42px, 7vw, 76px);
-      line-height: 1.1;
-      margin: 10px 0;
-    }
-
-    .accent { color: #38bdf8; }
-
-    .hero p {
-      max-width: 600px;
-      color: #94a3b8;
-      font-size: 19px;
-    }
-
-    section { padding: 65px 8%; }
-
-    section h2 { font-size: 30px; }
-
-    .card {
-      background: #151f32;
-      border: 1px solid #263248;
-      padding: 25px;
-      border-radius: 14px;
-      max-width: 700px;
-    }
-
-    footer {
-      padding: 30px 8%;
-      color: #94a3b8;
-      border-top: 1px solid #263248;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios profesionales de topografía, drones, fotogrametría, LiDAR y modelado 3D.">
+    <title>GEO3D | Ingeniería y Tecnología Geoespacial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
 
-  <nav>
-    <strong>IC TERRA</strong>
-    <div>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
+<header class="header">
+    <a href="#" class="logo">
+        <img src="img/icterra.PNG" alt="">
+    </a>
 
-  <main>
-    <div class="hero">
-      <span class="accent">Bienvenidos</span>
-      <h1>Terra <span class="accent">Ingenieria y Consultores</span></h1>
-      <p>
-        Welcome to my personal corner of the internet.
-        I'm passionate about technology, innovation,
-        creativity and building things that matter.
-      </p>
-      <p>
-        <a href="#about" class="accent">Discover more ↓</a>
-      </p>
-    </div>
+    <nav class="nav" id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 
-    <section id="about">
-      <h2>Acerca de Nosotros</h2>
-      <div class="card">
+    <a href="#contacto" class="btn-header">Solicitar cotización ↗</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        ☰
+    </button>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <span class="eyebrow">INGENIERÍA · TECNOLOGÍA · PRECISIÓN</span>
+
+        <h1>
+            Transformamos<br>
+            el terreno en<br>
+            <span>información 3D.</span>
+        </h1>
+
         <p>
-          I'm IC Terra. This is where I share my interests,
-          professional journey, ideas and projects.
-          More about me coming soon.
+            Soluciones geoespaciales de alta precisión mediante
+            drones, fotogrametría, tecnología LiDAR y escaneo 3D.
         </p>
-      </div>
-    </section>
 
-    <section id="projects">
-      <h2>Nuestros</h2>
-      <div class="card">
-        <h3>Projects coming soon</h3>
-        <p>Stay tuned for updates and new work.</p>
-      </div>
-    </section>
+        <div class="hero-buttons">
+            <a href="#servicios" class="btn-primary">Descubrir servicios ↗</a>
+            <a href="#proyectos" class="btn-outline">Ver proyectos</a>
+        </div>
+    </div>
 
-    <section id="contact">
-      <h2>Contactanos</h2>
-      <p>Interested in connecting or collaborating?</p>
-      <a class="accent" href="mailto:terraingenieriaconsultores@gmail.com">
-        Contact me
-      </a>
-    </section>
-  </main>
+    <div class="hero-bottom">
+        <span>GEOESPACIAL & DIGITAL ENGINEERING</span>
+        <span>01 / 04</span>
+    </div>
+</section>
 
-  <footer>
-    © 2026 IC Terra. All rights reserved.
-    <br>ic-terra.com
-  </footer>
+<section class="stats">
+    <div class="stat">
+        <h2>3D</h2>
+        <p>Modelado digital</p>
+    </div>
+    <div class="stat">
+        <h2>LiDAR</h2>
+        <p>Captura avanzada</p>
+    </div>
+    <div class="stat">
+        <h2>UAV</h2>
+        <p>Levantamientos aéreos</p>
+    </div>
+    <div class="stat">
+        <h2>GIS</h2>
+        <p>Análisis geoespacial</p>
+    </div>
+</section>
+
+<section class="about section" id="nosotros">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=1000"
+             alt="Dron realizando levantamiento aéreo">
+        <div class="image-label">PRECISIÓN EN CADA DETALLE</div>
+    </div>
+
+    <div class="about-content">
+        <span class="eyebrow">QUIÉNES SOMOS</span>
+        <h2>Tecnología que permite ver más allá.</h2>
+
+        <p>
+            Somos especialistas en soluciones de ingeniería geoespacial.
+            Integramos tecnología avanzada para capturar, procesar y
+            representar información del territorio.
+        </p>
+
+        <p>
+            Nuestro objetivo es convertir datos complejos en información
+            visual precisa para la toma de decisiones.
+        </p>
+
+        <a href="#contacto" class="text-link">Conoce más sobre nosotros ↗</a>
+    </div>
+</section>
+
+<section class="services section" id="servicios">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">NUESTRAS ESPECIALIDADES</span>
+            <h2>Soluciones tecnológicas</h2>
+        </div>
+        <p>Innovación aplicada a proyectos de ingeniería y territorio.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=900" alt="Drones">
+            <div class="service-info">
+                <span>01 / UAV</span>
+                <h3>Topografía con drones</h3>
+                <p>Levantamientos aéreos, ortomosaicos y modelos digitales del terreno.</p>
+                <a href="#contacto">Explorar servicio ↗</a>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900" alt="Tecnología y escaneo">
+            <div class="service-info">
+                <span>02 / LiDAR</span>
+                <h3>Escaneo láser 3D</h3>
+                <p>Captura de nubes de puntos y reconstrucción tridimensional.</p>
+                <a href="#contacto">Explorar servicio ↗</a>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Fotogrametría">
+            <div class="service-info">
+                <span>03 / 3D</span>
+                <h3>Fotogrametría</h3>
+                <p>Procesamiento de imágenes para modelos 3D y ortofotografías.</p>
+                <a href="#contacto">Explorar servicio ↗</a>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=900" alt="Modelado 3D">
+            <div class="service-info">
+                <span>04 / BIM</span>
+                <h3>Modelado 3D y BIM</h3>
+                <p>Representación digital de infraestructuras y superficies.</p>
+                <a href="#contacto">Explorar servicio ↗</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="technology">
+    <div class="technology-content">
+        <span class="eyebrow">TECNOLOGÍA AVANZADA</span>
+        <h2>Datos reales.<br><span>Visualización inteligente.</span></h2>
+        <p>
+            Combinamos equipos especializados y herramientas digitales
+            para obtener resultados de alta precisión.
+        </p>
+        <a href="#contacto" class="btn-primary">Trabajemos juntos ↗</a>
+    </div>
+</section>
+
+<section class="projects section" id="proyectos">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">PORTAFOLIO</span>
+            <h2>Proyectos destacados</h2>
+        </div>
+        <p>Soluciones digitales para diferentes sectores.</p>
+    </div>
+
+    <div class="project-grid">
+        <div class="project-item">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000" alt="Terreno montañoso">
+            <div>
+                <span>TOPOGRAFÍA</span>
+                <h3>Modelamiento del terreno</h3>
+            </div>
+        </div>
+
+        <div class="project-item">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1000" alt="Paisaje forestal">
+            <div>
+                <span>FOTOGRAMETRÍA</span>
+                <h3>Reconstrucción 3D</h3>
+            </div>
+        </div>
+
+        <div class="project-item">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1000" alt="Arquitectura">
+            <div>
+                <span>MODELADO 3D</span>
+                <h3>Modelos digitales</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact section" id="contacto">
+    <div class="contact-info">
+        <span class="eyebrow">HABLEMOS DE TU PROYECTO</span>
+        <h2>¿Tienes un proyecto en mente?</h2>
+        <p>Cuéntanos qué necesitas. Nuestro equipo puede ayudarte a encontrar la solución adecuada.</p>
+
+        <p class="contact-detail">✉ terraingenieriaconsultores@.com</p>
+        <p class="contact-detail">⌖ Lima, Perú</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="tel" placeholder="Teléfono">
+        <select required>
+            <option value="">Selecciona un servicio</option>
+            <option>Topografía con drones</option>
+            <option>Escaneo LiDAR</option>
+            <option>Fotogrametría</option>
+            <option>Modelado 3D y BIM</option>
+        </select>
+        <textarea placeholder="Cuéntanos sobre tu proyecto" rows="5"></textarea>
+        <button type="submit" class="btn-primary">Enviar consulta ↗</button>
+    </form>
+</section>
+
+</main>
+
+<footer class="footer">
+    <a href="#" class="logo">GEO<span>3D</span></a>
+    <p>Terra Ingenieria Consultores S.A.C</p>
+    <p>© 2026 IC-TERRA. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("nav");
+
+    menuToggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => nav.classList.remove("active"));
+    });
+
+    document.getElementById("contactForm").addEventListener("submit", e => {
+        e.preventDefault();
+        alert("Formulario preparado. Conecta un servicio de correo para recibir consultas.");
+    });
+</script>
 
 </body>
 </html>
